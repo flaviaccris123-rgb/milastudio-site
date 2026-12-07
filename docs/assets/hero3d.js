@@ -194,8 +194,9 @@ function iniciar() {
     renderer.setSize(w, h, false);
     cam.aspect = w / h; cam.updateProjectionMatrix();
     const celular = w < 920;
-    mundo.position.set(celular ? 0 : 3.0, celular ? 1.7 : 0.1, 0);
-    mundo.scale.setScalar(celular ? 0.5 : 0.82);
+    const meia = Math.tan(THREE.MathUtils.degToRad(20)) * 10 * cam.aspect;
+    mundo.position.set(celular ? 0 : Math.min(3.0, meia * 0.5), celular ? 1.7 : 0.1, 0);
+    mundo.scale.setScalar(celular ? 0.5 : Math.min(0.82, meia / 7));
   }
   ajustar(); addEventListener('resize', ajustar);
 
