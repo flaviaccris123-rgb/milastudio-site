@@ -223,6 +223,7 @@ def cabeca(t, caminho, alt):
 <title>{e(t['title'])}</title>
 <meta name="description" content="{e(t['desc'])}">
 <meta name="theme-color" content="#0a1430">
+<meta name="facebook-domain-verification" content="qlglx41zpyw5dbtslpqgcjngxm5rmy">
 <link rel="canonical" href="{SITE}{caminho}">
 <link rel="alternate" hreflang="pt-BR" href="{SITE}{pt_url}">
 <link rel="alternate" hreflang="en" href="{SITE}{en_url}">
